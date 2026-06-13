@@ -1,0 +1,18 @@
+{
+  "name": "playwright-e2e",
+  "version": "1.0.0",
+  "description": "End-to-end UI automation framework (Page Object Model) for the public Sauce Demo store, built with Playwright.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "e2e", "page-object-model", "qa", "automation"],
+  "author": "Mohamad Kais",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "dotenv": "^16.4.5"
+  }
+}
